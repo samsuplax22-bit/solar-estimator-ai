@@ -26,13 +26,15 @@
 *   **Environment Management:** `python-dotenv`
 
 ## f. Screenshots of the App in Action
-*(Note to Grader: Please see the repository files for full resolution images)*
+
 1. **The User Interface & Inputs:**
-   *(Upload a screenshot of the main screen with numbers entered)*
+   ![Input Screen](last.png)
+
 2. **AI Processing:**
-   *(Upload a screenshot of the 'Calculating requirements...' spinner)*
+   ![Loading Screen](Screenshot%202026-07-26%20153324.png)
+
 3. **The Final Output:**
-   *(Upload a screenshot of the generated load analysis and recommendation)*
+   ![Output Screen](image.png)
 
 ## g. How to Run the Project Locally
 To run this project on your own machine:
